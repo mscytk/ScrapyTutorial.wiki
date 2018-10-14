@@ -146,10 +146,16 @@ Item Pipelineとは、主に以下のような仕事をしてくれる仕組み�
 
 [日本語文字をローマ字に変換するpykakasiモジュールのインストールと利用について \- Qiita](https://qiita.com/komorin0521/items/8cd1eb0cdb4a9ede217e#python3%E7%B3%BB%E7%B5%B1)
 
+できたどーーー！！！
 
+![ダウンロード完了](https://github.com/mscytk/BirdCollect/blob/master/result01.png)
 
 ### やってみた③
+とりま、今回はシンプルなShellで100枚以上の画像を持つフォルダをリストアップし、まとめてzipアーカイブした。
+↓によれば、フォルダ名がラベルに設定された画像が一括アップロードされる仕様らしい。
 [ローカルディスク](https://cloud.google.com/vision/automl/docs/create#upload_your_images)のやりかたでアップロード＆ラべリング
+
+無事、[トレーニングデータのインポート完了！](https://beta-dot-custom-vision.appspot.com/vision/datasets/train?dataset=ICN8279920174551885545&model=ICN7597883737686098215&project=birdai-216515)
 
 #### とれーにんぐ
 [ぽちっと](https://beta-dot-custom-vision.appspot.com/vision/datasets/train?dataset=ICN8279920174551885545&model=ICN7597883737686098215&project=birdai-216515)。
