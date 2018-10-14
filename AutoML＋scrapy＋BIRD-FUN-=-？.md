@@ -45,7 +45,7 @@
 ちなみに[ヒューマンラべリングのリクエスト](https://cloud.google.com/vision/automl/docs/create#request_labeling_through_human_labeling)というサービスもありましたが、費用感がわからないｗ
 
 図鑑にしたいという欲求を踏まえると、そもそも自分が持っている画像じゃ量も種類も足りないし、仕分けが大変。
-なんかよい方法がないかなー・・・で、
+なんかよい方法がないかなー・・・
 
 ## 鳥と言えば「日本野鳥の会」
 [フォトギャラリー野鳥写真図鑑](https://www.birdfan.net/pg/)
@@ -100,6 +100,8 @@ Python上で動くフレームワークライブラリで、クローリング�
 目的地はここ↓`def req_card(self, response):`で処理している。
 ![](https://github.com/mscytk/BirdCollect/blob/master/birdfan03.png)
 
+[python の yield。サクッと理解するには return と比較](http://ailaby.com/yield/)
+
 #### scrapy shellのはなし
 「scrapyにはshellモードがあり、インタラクティブにスクレイピングすることができます。chromeと合わせて使うと比較的簡単にWebページからスクレイピングできます。プログラムを書く前に、どういうxpathを書けばよいかなどを検討するのに便利です。」
 [scrapy shellでスクレイピングする \- Qiita](https://qiita.com/te20/items/80879072defdff645b85)
@@ -108,10 +110,24 @@ Python上で動くフレームワークライブラリで、クローリング�
 
 ![](https://github.com/mscytk/BirdCollect/blob/master/scrapy_shell02.png)
 
+そんなこんなでリストした結果を[JSON](https://github.com/mscytk/ScrapyTutorial/blob/master/tutorial/list.json)に出力してみました。
+・・・それなりに取れてるけど、だいぶ漏れている感・・・・10000件以上あるはずなんだが・・・
+クローリングのやり方がよくなさそう。
+
+### なおしてみた②
+[ソースコード](https://github.com/mscytk/ScrapyTutorial/blob/master/tutorial/tutorial/spiders/bird003.py)
+
+RuleとLinkExtractorがつおい。
+今回のパターンだと、スクレイプ対象にしたいページのURLパターンがわかっているので、それを`allow`パラメタに正規表現で指定するだけでおｋ。
+
 ### 画像が欲しい
 野鳥の画像をローカルPCに保存できた話。
+ポイントは
+* Itemクラスというものを定義する
+* Itemクラスを処理するPipelineメソッドをオーバーライド  
+  →ここで要件に準じたフォルダ構造で画像ファイルを保存する処理を書く
 
-#### Item PipeLineのはなし
+#### Item PipeLine
 [Python \+ Scrapyで画像を巡回取得する \- Qiita](https://qiita.com/take-iwiw/items/be292150316a3ca033eb)を参考に、というかロジックはほぼパクり。
 
 Item Pipelineとは、主に以下のような仕事をしてくれる仕組み。
@@ -124,10 +140,13 @@ Item Pipelineとは、主に以下のような仕事をしてくれる仕組み�
 [pythonでスクレイピング&画像一括ダウンロード](http://akiniwa.hatenablog.jp/entry/2013/12/04/234835)
 
 #### ローマ字変換のはなし
+スクレイプの際、AutoMLのラベルに使いたい大事な情報「鳥の種別名」は日本語のまま取得されます。
+が、AutoMLの仕様上、日本語はおｋではないので、せめてローマ字にしたい。
+・・・・ありました、いいのが。
+
 [日本語文字をローマ字に変換するpykakasiモジュールのインストールと利用について \- Qiita](https://qiita.com/komorin0521/items/8cd1eb0cdb4a9ede217e#python3%E7%B3%BB%E7%B5%B1)
 
-### やってみた②
-[ソースコード](https://github.com/mscytk/ScrapyTutorial/blob/master/tutorial/tutorial/spiders/bird003.py)
+
 
 ### やってみた③
 [ローカルディスク](https://cloud.google.com/vision/automl/docs/create#upload_your_images)のやりかたでアップロード＆ラべリング
