@@ -14,10 +14,6 @@
 自分が撮影した野鳥の写真（画像データ）を食べさせたら、鳥の種類を判別する**AI野鳥図鑑**みたいなやつ。
 とりあえず画像は手でアップロードでもよいけど、ゆくゆくはGoogleフォトに自動バックアップしたデータから判別して、アルバム化してくれたら偉いんだけどなー。
 
-# イメージ
-[いめーじ](https://github.com/mscytk/BirdCollect/blob/master/study.pdf)
-![](https://github.com/mscytk/BirdCollect/blob/master/study.pdf)
-
 ## AutoML (Cloud AutoML Vision) とは
 「機械学習の専門知識がなくとも画像認識を使ったカスタムの機械学習ができるサービス」です。
 (by [atmarkIT](http://www.atmarkit.co.jp/ait/articles/1801/30/news020.html)）
@@ -79,6 +75,11 @@ Python上で動くフレームワークライブラリで、クローリング�
   ダウンロードしたwebページから、自分が欲しい情報(一部)を抜き出す作業
 
 [「人とWebに優しい」Scrapyの使い方サンプル〜 \#PyConJP 2017のつづき\(なお野球\) \- Lean Baseball](http://shinyorke.hatenablog.com/entry/scrapy-example-yakiu)
+
+
+# イメージ
+[いめーじ](https://github.com/mscytk/BirdCollect/blob/master/study.pdf)
+![](https://github.com/mscytk/BirdCollect/blob/master/study.pdf)
 
 ### やってみた①
 超おあつらえ向きのQiita記事があったので、いきなりやってみました。
