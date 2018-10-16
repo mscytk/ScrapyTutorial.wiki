@@ -81,7 +81,7 @@ Python上で動くフレームワークライブラリで、クローリング�
 [いめーじ](https://github.com/mscytk/BirdCollect/blob/master/study.pdf)
 ![](https://github.com/mscytk/BirdCollect/blob/master/study.pdf)
 
-### やってみた①
+### やってみた①（scrapy入門）
 超おあつらえ向きのQiita記事があったので、いきなりやってみました。
 [python超初心者がスクレイピングしてみる \- Qiita](https://qiita.com/ritukiii/items/272d485e8a249d0d1bd7)
 
@@ -115,7 +115,7 @@ Python上で動くフレームワークライブラリで、クローリング�
 ・・・それなりに取れてるけど、だいぶ漏れている感・・・・10000件以上あるはずなんだが・・・
 クローリングのやり方がよくなさそう。
 
-### なおしてみた②
+### なおしてみた②（クローリング改善＆画像ダウンロード実装）
 [ソースコード](https://github.com/mscytk/ScrapyTutorial/blob/master/tutorial/tutorial/spiders/bird003.py)
 
 RuleとLinkExtractorがつおい。
@@ -151,7 +151,7 @@ Item Pipelineとは、主に以下のような仕事をしてくれる仕組み�
 
 ![ダウンロード完了](https://github.com/mscytk/BirdCollect/blob/master/result01.png)
 
-### やってみた③
+### やってみた③（収集した画像をアーカイブしてAutoMLにアップロード⇒トレーニング⇒試行）
 とりま、今回はシンプルなShellで100枚以上の画像を持つフォルダをリストアップし、まとめてzipアーカイブした。
 ↓によれば、フォルダ名がラベルに設定された画像が一括アップロードされる仕様らしい。
 [ローカルディスク](https://cloud.google.com/vision/automl/docs/create#upload_your_images)のやりかたでアップロード＆ラべリング
