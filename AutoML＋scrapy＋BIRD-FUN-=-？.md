@@ -101,6 +101,8 @@ Python上で動くフレームワークライブラリで、クローリング�
 目的地はここ↓`def req_card(self, response):`で処理している。
 ![](https://github.com/mscytk/BirdCollect/blob/master/birdfan03.png)
 
+#### yieldってなんぞ？
+読み方も動作もなぞい予約語？「yield」ってのが、ふつうreturnって書くだろｊｋって場所に出てきて戸惑ったので、ぐぐったら↓これがわかりやすかったですまる  
 [python の yield。サクッと理解するには return と比較](http://ailaby.com/yield/)
 
 #### scrapy shellのはなし
