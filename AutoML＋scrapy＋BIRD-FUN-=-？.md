@@ -167,9 +167,9 @@ Item Pipelineとは、主に以下のような仕事をしてくれる仕組み�
 無事、[トレーニングデータのインポート完了！](https://beta-dot-custom-vision.appspot.com/vision/datasets/train?dataset=ICN8279920174551885545&model=ICN7597883737686098215&project=birdai-216515)
 
 #### とれーにんぐ
-[ぽちっと](https://beta-dot-custom-vision.appspot.com/vision/datasets/train?dataset=ICN8279920174551885545&model=ICN7597883737686098215&project=birdai-216515)。
+[ぽちっと](https://beta-dot-custom-vision.appspot.com/vision/datasets/train?dataset=ICN6213826902073547616&model=ICN122344920234720508&project=birdai-216515)。
 
 ## いよいよ
 「AI野鳥図鑑 fear. 日本野鳥の会と有志の方々」（仮）に、我がBirder生活にて収録された秘蔵（？）の一部を判別する栄誉を授けよう！
 
-いざ、学習の成果を見せてみよ！
+いざ、学習の成果を[見せてみよ](https://beta-dot-custom-vision.appspot.com/vision/datasets/predict?dataset=ICN6213826902073547616&model=ICN122344920234720508&project=birdai-216515)！
